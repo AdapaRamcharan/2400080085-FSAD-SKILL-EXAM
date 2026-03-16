@@ -12,7 +12,6 @@ public class ClientDemo {
 
         SessionFactory factory = new Configuration().configure().buildSessionFactory();
 
-        // I. Insert a new record
         Session session1 = factory.openSession();
         Transaction tx1 = session1.beginTransaction();
 
@@ -23,7 +22,7 @@ public class ClientDemo {
         tx1.commit();
         session1.close();
 
-        // II. Update Name and Status based on ID
+      
         Session session2 = factory.openSession();
         Transaction tx2 = session2.beginTransaction();
 
